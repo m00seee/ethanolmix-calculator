@@ -10,7 +10,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: ShellCheck (setup.sh)
         uses: ludeeus/action-shellcheck@master
@@ -18,7 +18,7 @@ jobs:
           scandir: '.'
 
       - name: Hadolint (Dockerfile)
-        uses: hadolint/hadolint-action@v3.3.0
+        uses: hadolint/hadolint-action@v3.4.0
         with:
           dockerfile: Dockerfile
 
